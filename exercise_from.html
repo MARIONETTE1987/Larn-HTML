@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>สมัครสมาชิกชมรมคนรักคอม</title>
+</head>
+<body>
+		<h1>แบบฟอร์มสมัครสมาชิกชมรมคนรักคอม</h1>
+        <hr="2"><hr>
+		<p>กรุณากรอกข้อมูลให้ครบถ้วน</p>
+
+		<form action="#">
+			<p>
+				<label for="first-name">ชื่อ</label><br>
+				<input type="text" id="first-name" name="first_name" autocomplete="given-name" required>
+			</p>
+			<p>
+				<label for="last-name">นามสกุล</label><br>
+				<input type="text" id="last-name" name="last_name" autocomplete="family-name" required>
+			</p>
+			<p>
+				<label for="username">Username</label><br>
+				<input type="text" id="username" name="username" autocomplete="username" required>
+			</p>
+			<p>
+				<label for="password">Password</label><br>
+				<input type="password" id="password" name="password" autocomplete="new-password" required>
+			</p>
+			<p>
+				<label for="address">ที่อยู่</label><br>
+				<textarea id="address" name="address" rows="4" required></textarea>
+			</p>
+			<p>
+				<label for="age">อายุ</label><br>
+				<input type="number" id="age" name="age" min="1" max="120" required>
+			</p>
+			<p>
+				<label for="gender">เพศ</label><br>
+				<select id="gender" name="gender" required>
+					<option value="" disabled selected>-- กรุณาเลือกเพศ --</option>
+					<option value="ชาย">ชาย</option>
+					<option value="หญิง">หญิง</option>
+					<option value="อื่น ๆ">อื่น ๆ</option>
+					<option value="ไม่ประสงค์ระบุ">ไม่ประสงค์ระบุ</option>
+				</select>
+			</p>
+			<p>
+				<label for="birth-date">วันเดือนปีเกิด</label><br>
+				<input type="date" id="birth-date" name="birth_date" required>
+			</p>
+			<p>
+				<label for="shirt-color">สีเสื้อที่ชอบ</label><br>
+				<input type="color" id="shirt-color" name="shirt_color" value="#3366cc">
+			</p>
+			<p>
+				<label for="hobby">งานอดิเรกที่ชื่นชอบ</label><br>
+				<textarea id="hobby" name="hobby" rows="3" placeholder="เช่น เขียนโปรแกรม เล่นเกม อ่านหนังสือ" required></textarea>
+			</p>
+			<button type="submit">ส่งใบสมัคร</button>
+			<button type="reset">ล้างข้อมูล</button>
+		</form>
+	</main>
+</body>
+</html>
