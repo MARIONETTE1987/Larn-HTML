@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟอร์มแรก</title>
+</head>
+<body>
+
+
+
+                                  <h1>แบบฟอร์มแนำนำตัว</h1>
+                                           <form>
+<label for="numid">รหัสนักศึกษา</label><br>
+<input style="height: 30px;" type="number" id="numid" name="numid" placeholder="กรุณากรอกรหัสนักศึกษา" required><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="fname">ชื่อ - นามสกุล</label><br>
+<input  style="height: 30px;"type="text" id="fname" name="fname" placeholder="ชื่อ" required >
+<input style="height: 30px;" type="text" id="lname" name="lname" placeholder="นามสกุล" required >
+<br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="nname">ชื่อเล่น</label><br>
+<input style="height: 30px;" type="text" id="nname" name="nname" placeholder="กรอกชื่อเล่น" required><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="age">อายุ</label><br>
+<input style="height: 30px;" type="number" id="age" name="age" placeholder="กรุณากรอกอายุ" required><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="email">อีเมล</label><br>    
+<input style="height: 30px;" type="email" id="email" name="email" placeholder="กรุณากรอกอีเมล" required><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="tel">เบอร์โทรศัพท์</label><br>
+<input style="height: 30px;" type="tel" id="tel" name="tel" placeholder="กรุณากรอกเบอร์โทรศัพท์" required><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="password">รหัสผ่าน</label><br>   
+<input style="height: 30px;" type="password" id="password" name="password"minlength="8" autocomplete="new-password" placeholder="กรุณากรอกพาสเวิร์ดของคุณ" required><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="website">เว็บไซต์ : </label>
+<input style="width: 38%;" type="url" id="website" name="website"
+placeholder="https://example.com"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="keyword">ค้นหา :</label>
+<input style="height: 30px;" type="search" id="keyword" name="keyword"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="birthdate">วันเกิด :</label>
+<input style="height: 30px; width: 38%;" type="date" id="birthdate" name="birthdate">
+<!------------------------------------------------------------------------------------------------------>
+<label for="start-time">เวลาเริ่ม :</label>
+<input style="height: 30px; width: 38%;" type="time" id="start-time" name="start_time"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="appointment">วันและเวลานัดหมาย:</label>
+<input style="height: 30px; width: 38%;" type="datetime-local" id="appointment" name="appointment"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="month">เดือน :</label>
+<input style="height: 30px; width: 38%;" type="month" id="month" name="month">
+<!------------------------------------------------------------------------------------------------------>
+<label for="week">สัปดาห์ :</label>
+<input style="height: 30px; width: 38%;" type="week" id="week" name="week"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="color">สีที่ชอบ :</label>
+<input style="height: 50px; width: 50px;" type="color" id="color" name="color" value="#3366cc"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<label for="rating">ความพึงพอใจ:</label><br>
+<input style="height: 30px; width: 38%;" type="range" id="rating" name="rating"
+min="0" max="10" value="5" step="1"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<center>   
+    <!---fieldset คือ กล่องข้อมูล---> <!---legend คือ หัวข้อของกล่องข้อมูล--->
+<fieldset cellpadding="10" style="width: 38%;">
+                                <!---ชุดข้อมูล ที่1--->
+<legend>รูปแบบการเรียน</legend>
+<input type="radio" id="onsite" name="mode" value="onsite">
+<label for="onsite">ในห้องเรียน</label>
+                                <!---ชุดข้อมูล ที่2--->
+<input type="radio" id="online" name="mode" value="online">
+<label for="online">ออนไลน์</label>
+
+</fieldset><br>
+
+<!------------------------------------------------------------------------------------------------------>
+<fieldset>
+<legend>หัวข้อที่สนใจ</legend>
+<input type="checkbox" id="html" name="topic" value="html">
+<label for="html">HTML</label>
+<input type="checkbox" id="css" name="topic" value="css">
+<label for="css">CSS</label>
+<input type="checkbox" id="js" name="topic" value="javascript">
+<label for="js">JavaScript</label>
+</fieldset>
+</center><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<!--type="file" คือการเลือกไฟล์-->
+<label for="photo">เลือกภาพ :</label>
+<input type="file" id="photo" name="photo" accept="image/*"><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<!---input type="hidden" คือ การซ่อนข้อมูล--->
+<input type="hidden" name="form_version" value="1">
+<!------------------------------------------------------------------------------------------------------>
+<button type="submit">การส่งข้อมูล</button>
+<button type="reset">ล้างข้อมูล</button>
+<button type="button">ปุ่มทั่วไป</button><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<!-------------Select กล่องเลือก Item------------------------->
+<label for="level">ระดับความรู้ :</label>
+<select id="level" name="level">
+                                    <option value="beginner">เริ่มต้น</option>
+                                    <option value="intermediate">ปานกลาง</option>
+                                    <option value="advanced">สูง</option>
+</select><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<!-----------------Textarea กล่องข้อความยาว------------------------->
+<label for="message">ข้อความ </label><br>
+<textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+<!------------------------------------------------------------------------------------------------------>
+<button type="submit" style="width: 48%; height: 48px;">ส่งข้อมูล</button>
+<hr=1>
+
+
+
+
+
+                                           </form>
+
+</body>
+</html>
